@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap');
+
+:root {
+  --font-bt-bold: 'BTCurve-Bold', 'Montserrat', 'Outfit', sans-serif;
+  --font-bt-headline: 'BTCurve-Headline', 'Montserrat', 'Outfit', sans-serif;
+  --font-bt-regular: 'BTCurve-Regular', 'Montserrat', 'Inter', sans-serif;
+  --font-mont-extrabold-italic: 'Montserrat-ExtraBoldItalic', 'Montserrat', sans-serif;
+  --font-mont-regular: 'Montserrat', sans-serif;
+  --font-wingding: 'wingding', cursive;
+}
+
+@font-face {
+  font-family: 'BTCurve-Bold';
+  src: local('Outfit Bold'), local('Outfit-Bold'), local('Montserrat Bold');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'BTCurve-Headline';
+  src: local('Outfit Black'), local('Outfit-Black'), local('Montserrat Black');
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: 'BTCurve-Regular';
+  src: local('Outfit Regular'), local('Outfit-Regular'), local('Montserrat');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Montserrat-ExtraBoldItalic';
+  src: local('Montserrat ExtraBold Italic'), local('Montserrat-ExtraBoldItalic');
+  font-weight: 800;
+  font-style: italic;
+}
+

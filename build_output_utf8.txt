@@ -1,0 +1,118 @@
+﻿
+> @figma/my-make-file@0.0.1 build
+> vite build
+
+[36mvite v6.3.5 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 7 modules transformed.
+node.exe : [31mΓ£ù[39m 
+Build failed in 256ms
+At C:\Program 
+Files\nodejs\npm.ps1:29 
+char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([31mΓ£  
+  ù[39m Build failed in 2   
+ 56ms:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[31merror during build:
+[31m[@tailwindcss/vite:gener
+ate:build] defaultTheme.fontF
+amily.cursive is not 
+iterable[31m
+file: [36mC:/Users/Kavita/De
+sktop/projects/arul poylmers/
+src/styles/index.css[31m
+    at C:/Users/Kavita/Deskto
+p/projects/arul poylmers/tail
+wind.config.js:19:73
+    at eval_evalModule (C:\Us
+ers\Kavita\Desktop\projects\a
+rul poylmers\node_modules\jit
+i\dist\jiti.cjs:1:155533)
+    at C:\Users\Kavita\Deskto
+p\projects\arul poylmers\node
+_modules\jiti\dist\jiti.cjs:1
+:154214
+    at async Function.import 
+(C:\Users\Kavita\Desktop\proj
+ects\arul poylmers\node_modul
+es\jiti\dist\jiti.cjs:1:15830
+1)
+    at async ot (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+@tailwindcss/node/dist/index.
+mjs:10:4615)
+    at async Promise.all 
+(index 0)
+    at async ct (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+@tailwindcss/node/dist/index.
+mjs:10:3924)
+    at async file:///C:/Users
+/Kavita/Desktop/projects/arul
+%20poylmers/node_modules/tail
+windcss/dist/chunk-G2G5QLSU.m
+js:26:861
+    at async Promise.all 
+(index 0)
+    at async Promise.all 
+(index 0)
+    at async Zr (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+tailwindcss/dist/chunk-G2G5QL
+SU.mjs:26:777)
+    at async ti (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+tailwindcss/dist/chunk-G2G5QL
+SU.mjs:35:158)
+    at async mn (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+tailwindcss/dist/chunk-G2G5QL
+SU.mjs:35:1123)
+    at async $a (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+tailwindcss/dist/chunk-G2G5QL
+SU.mjs:35:1898)
+    at async $a (file:///C:/U
+sers/Kavita/Desktop/projects/
+arul%20poylmers/node_modules/
+@tailwindcss/node/dist/index.
+mjs:10:3433)
+    at async C.generate (file
+:///C:/Users/Kavita/Desktop/p
+rojects/arul%20poylmers/node_
+modules/@tailwindcss/vite/dis
+t/index.mjs:1:3571)
+    at async 
+Object.transform (file:///C:/
+Users/Kavita/Desktop/projects
+/arul%20poylmers/node_modules
+/@tailwindcss/vite/dist/index
+.mjs:1:2338)
+    at async transform (file:
+///C:/Users/Kavita/Desktop/pr
+ojects/arul%20poylmers/node_m
+odules/rollup/dist/es/shared/
+node-entry.js:21269:16)
+    at async 
+ModuleLoader.addModuleSource 
+(file:///C:/Users/Kavita/Desk
+top/projects/arul%20poylmers/
+node_modules/rollup/dist/es/s
+hared/node-entry.js:21497:36)
+[39m
+

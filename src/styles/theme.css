@@ -1,0 +1,167 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: #1e293b;
+  --card: #ffffff;
+  --card-foreground: #1e293b;
+  --popover: #ffffff;
+  --popover-foreground: #1e293b;
+  --primary: #0066FF; /* Arul Blue */
+  --primary-foreground: #ffffff;
+  --secondary: #FF1A24; /* Arul Red */
+  --secondary-foreground: #ffffff;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #f8fafc;
+  --accent-foreground: #0066FF;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --input-background: #ffffff;
+  --switch-background: #cbd5e1;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-normal: 400;
+  --ring: #0066FF;
+  --radius: 1rem;
+  
+  /* Arul Brand Colors */
+  --arul-blue: #0066FF;
+  --arul-red: #FF1A24;
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --card: #1e293b;
+  --card-foreground: #f8fafc;
+  --primary: #38bdf8;
+  --primary-foreground: #0f172a;
+  --secondary: #f43f5e;
+  --secondary-foreground: #ffffff;
+  --border: #334155;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-arul-blue: var(--arul-blue);
+  --color-arul-red: var(--arul-red);
+
+  --font-bt-bold: "BTCurve-Bold", "Montserrat", sans-serif;
+  --font-bt-headline: "BTCurve-Headline", "Montserrat", sans-serif;
+  --font-bt-regular: "BTCurve-Regular", "Montserrat", sans-serif;
+  --font-mont-extrabold-italic: "Montserrat-ExtraBoldItalic", "Montserrat", sans-serif;
+  --font-mont-regular: "Montserrat", sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-bt-regular);
+    font-size: 1.1rem; /* Content writings size */
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bt-headline uppercase tracking-tight;
+    color: var(--arul-blue); /* Default heading color */
+  }
+
+  h1 {
+    @apply text-5xl md:text-7xl mb-8 leading-[1.1]; /* Heading size */
+  }
+
+  h2 {
+    @apply text-3xl md:text-5xl mb-6 leading-tight; /* Subheading size */
+  }
+
+  h3 {
+    @apply text-2xl md:text-4xl mb-4;
+  }
+
+  p {
+    @apply font-mont-regular text-slate-500 mb-6;
+    font-size: 1.1rem; /* Content writings size */
+  }
+
+  label {
+    @apply text-sm font-medium leading-none mb-2 block;
+  }
+
+  button {
+    @apply font-bt-bold uppercase tracking-widest transition-all;
+  }
+
+  input, textarea {
+    @apply font-mont-regular text-base;
+  }
+
+  /* Custom animations */
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+  }
+
+  .animate-shimmer {
+    animation: shimmer 3s infinite;
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+}
